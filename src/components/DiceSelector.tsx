@@ -87,7 +87,12 @@ export default function DiceSelector({ spec, onChange, disabled }: Props) {
 
 const makeStyles = (t: Theme) =>
 	StyleSheet.create({
-		grid: { flexDirection: "row", flexWrap: "wrap", gap: GAP },
+		grid: {
+			flexDirection: "row",
+			flexWrap: "wrap",
+			gap: GAP,
+			justifyContent: "center",
+		},
 		die: {
 			flex: 1,
 			alignItems: "center",
